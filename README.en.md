@@ -6,11 +6,11 @@ An NVDA add-on that routes synthesizer speech or application audio through Virtu
 
 ## Download
 
-**Current version: 1.78.**
+**Current version: 1.79.** A rapid repeat of the shortcut no longer reverses the last routing toggle.
 
 [Download the latest add-on from proszczok.pl](https://proszczok.pl/kierowca/Kierowca%20by%20Proszczok.nvda-addon)
 
-[Download the 1.78 add-on file directly from GitHub](https://github.com/proszczok2002/Kierowca-by-Proszczok/releases/download/v1.78/Kierowca-by-Proszczok-1.78.nvda-addon)
+[Download the 1.79 add-on file directly from GitHub](https://github.com/proszczok2002/Kierowca-by-Proszczok/releases/download/v1.79/Kierowca-by-Proszczok-1.79.nvda-addon)
 
 GitHub provides documentation, release history, contact and an additional manual download of the `.nvda-addon` file. Each release includes its own installer, identical to the package on the author's website. Automatic updates continue to use **proszczok.pl** exclusively.
 

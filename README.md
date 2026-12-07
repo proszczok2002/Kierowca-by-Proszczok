@@ -6,11 +6,11 @@ Dodatek do NVDA, który przekierowuje mowę syntezatora lub dźwięk programu pr
 
 ## Pobierz
 
-**Aktualna wersja: 1.78.**
+**Aktualna wersja: 1.79.** Szybkie powtórzenie skrótu nie odwraca włączenia ani wyłączenia routingu.
 
 [Pobierz najnowszy dodatek z proszczok.pl](https://proszczok.pl/kierowca/Kierowca%20by%20Proszczok.nvda-addon)
 
-[Pobierz plik dodatku 1.78 bezpośrednio z GitHuba](https://github.com/proszczok2002/Kierowca-by-Proszczok/releases/download/v1.78/Kierowca-by-Proszczok-1.78.nvda-addon)
+[Pobierz plik dodatku 1.79 bezpośrednio z GitHuba](https://github.com/proszczok2002/Kierowca-by-Proszczok/releases/download/v1.79/Kierowca-by-Proszczok-1.79.nvda-addon)
 
 Oficjalna strona: **https://proszczok.pl/kierowca/**. Link pobierania zawsze prowadzi do najnowszego wydania.
 

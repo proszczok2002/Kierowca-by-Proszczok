@@ -1,5 +1,10 @@
 # Wydania / Releases
 
+## 1.79
+
+- PL: Szybkie powtórzenie skrótu NVDA+Shift+Alt+K nie odwraca włączenia ani wyłączenia dźwięku.
+- EN: Rapid repeats of NVDA+Shift+Alt+K no longer reverse the last routing toggle.
+
 ## 1.78
 
 Dodano menu **Wsparcie** z PayPal, Revolut i stroną autora. W NVDA → Narzędzia → Kierowca by Proszczok dostępne są teraz **Ustawienia…** oraz **Wsparcie**. Link otwiera się dopiero po wybraniu.
